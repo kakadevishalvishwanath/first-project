@@ -1,0 +1,7 @@
+com\mycompany\cbs_chatbot\Preprocessor.class
+com\mycompany\cbs_chatbot\ChatterFrame.class
+com\mycompany\cbs_chatbot\StudentName.class
+com\mycompany\cbs_chatbot\db_Driver.class
+com\mycompany\cbs_chatbot\ChatDBOperation.class
+com\mycompany\cbs_chatbot\Cbs_chatbot.class
+com\mycompany\cbs_chatbot\ChatInitiator.class
